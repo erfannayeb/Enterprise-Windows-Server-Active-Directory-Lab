@@ -1,5 +1,9 @@
 # Small Business Network Infrastructure Lab
 
+![pfSense](https://img.shields.io/badge/pfSense-CE-212121?style=flat-square&logo=pfsense&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows%20Server-2022-0078D4?style=flat-square&logo=windows&logoColor=white) ![Active Directory](https://img.shields.io/badge/Active%20Directory-DS-0A66C2?style=flat-square) ![Group Policy](https://img.shields.io/badge/Group%20Policy-GPO-5C2D91?style=flat-square) ![OpenVPN](https://img.shields.io/badge/OpenVPN-LDAP%20auth-EA7E20?style=flat-square&logo=openvpn&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-homelab-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+
+**Portfolio:** **Windows Server & AD Lab** · [Microsoft 365 Admin Lab](https://github.com/erfannayeb/Microsoft-365-Admin-Lab) · [IT Helpdesk Ticketing Lab](https://github.com/erfannayeb/IT-Helpdesk-Ticketing-Lab) · [SIEM Homelab (Wazuh)](https://github.com/erfannayeb/Homelab-SIEM-Wazuh)
+
 A hands-on homelab simulating a real small business IT environment. Built entirely in VirtualBox using pfSense, Windows Server 2022, and Ubuntu Server. Covers network segmentation, firewall policy, Active Directory administration, Group Policy, file services, and remote access.
 
 ---
@@ -257,3 +261,15 @@ Base DN:         DC=corp,DC=local
 - Group Policy — security baselines, endpoint hardening, preference-based drive mapping
 - NTFS permission design and role-based access control
 - OpenVPN deployment with LDAP/Active Directory authentication
+
+---
+
+## More from my portfolio
+
+| Project | Focus |
+|---|---|
+| [Microsoft 365 Admin Lab](https://github.com/erfannayeb/Microsoft-365-Admin-Lab) | Users and licences, Exchange Online, Entra ID MFA, Teams, SharePoint |
+| [IT Helpdesk Ticketing Lab](https://github.com/erfannayeb/IT-Helpdesk-Ticketing-Lab) | Jira Service Management, ITIL ticket lifecycle, SLAs |
+| [SIEM Homelab (Wazuh)](https://github.com/erfannayeb/Homelab-SIEM-Wazuh) | Wazuh SIEM, attack simulation, detection, MITRE ATT&CK |
+
+**Erfan Nayeb Aghaei** · Bochum, Germany · [LinkedIn](https://www.linkedin.com/in/erfan-nayeb-aghaei/) · [GitHub](https://github.com/erfannayeb)
